@@ -1,0 +1,211 @@
+dataset,method,condition,nmse_db,mae
+Digits,Noisy,G0.10,-13.614,0.0804
+Digits,Noisy,G0.20,-7.593,0.1609
+Digits,Noisy,G0.30,-4.071,0.2413
+Digits,Noisy,G0.15+I0.05,-4.647,0.1668
+Digits,Noisy,I0.10,-3.403,0.0988
+Digits,Tikhonov,G0.10,-11.448,0.1034
+Digits,Tikhonov,G0.20,-9.405,0.1307
+Digits,Tikhonov,G0.30,-7.304,0.1664
+Digits,Tikhonov,G0.15+I0.05,-7.736,0.1422
+Digits,Tikhonov,I0.10,-6.905,0.1451
+Digits,Low-pass,G0.10,-10.576,0.1122
+Digits,Low-pass,G0.20,-8.129,0.1508
+Digits,Low-pass,G0.30,-5.779,0.1983
+Digits,Low-pass,G0.15+I0.05,-6.263,0.1762
+Digits,Low-pass,I0.10,-5.352,0.191
+Digits,Wiener,G0.10,-13.098,0.0834
+Digits,Wiener,G0.20,-9.727,0.1241
+Digits,Wiener,G0.30,-7.825,0.155
+Digits,Wiener,G0.15+I0.05,-8.278,0.1365
+Digits,Wiener,I0.10,-7.452,0.1381
+Digits,Graph TV,G0.10,-11.142,0.1057
+Digits,Graph TV,G0.20,-9.462,0.1271
+Digits,Graph TV,G0.30,-7.032,0.1696
+Digits,Graph TV,G0.15+I0.05,-6.663,0.1447
+Digits,Graph TV,I0.10,-5.322,0.1561
+Digits,NARGU (ours),G0.10,-11.689,0.0977
+Digits,NARGU (ours),G0.20,-9.604,0.1274
+Digits,NARGU (ours),G0.30,-7.36,0.1651
+Digits,NARGU (ours),G0.15+I0.05,-9.098,0.1264
+Digits,NARGU (ours),I0.10,-8.856,0.117
+Digits,Unrolled-L2,G0.10,-11.586,0.0997
+Digits,Unrolled-L2,G0.20,-9.558,0.1276
+Digits,Unrolled-L2,G0.30,-7.464,0.1629
+Digits,Unrolled-L2,G0.15+I0.05,-7.9,0.1413
+Digits,Unrolled-L2,I0.10,-7.068,0.1446
+Digits,MLP,G0.10,-14.119,0.0649
+Digits,MLP,G0.20,-12.208,0.0823
+Digits,MLP,G0.30,-10.239,0.1049
+Digits,MLP,G0.15+I0.05,-10.66,0.0946
+Digits,MLP,I0.10,-9.939,0.1012
+Digits,GCN,G0.10,-13.62,0.0792
+Digits,GCN,G0.20,-8.26,0.1481
+Digits,GCN,G0.30,-4.901,0.2183
+Digits,GCN,G0.15+I0.05,-5.614,0.1585
+Digits,GCN,I0.10,-4.494,0.1333
+Digits,abl: no robust,G0.10,-11.544,0.101
+Digits,abl: no robust,G0.20,-9.524,0.1284
+Digits,abl: no robust,G0.30,-7.503,0.1622
+Digits,abl: no robust,G0.15+I0.05,-7.917,0.1417
+Digits,abl: no robust,I0.10,-7.107,0.1463
+Digits,abl: no noise-cond,G0.10,-12.764,0.0877
+Digits,abl: no noise-cond,G0.20,-9.691,0.1263
+Digits,abl: no noise-cond,G0.30,-7.293,0.1665
+Digits,abl: no noise-cond,G0.15+I0.05,-9.206,0.1233
+Digits,abl: no noise-cond,I0.10,-9.102,0.107
+Digits,abl: no spectral,G0.10,-11.69,0.0968
+Digits,abl: no spectral,G0.20,-9.575,0.1277
+Digits,abl: no spectral,G0.30,-7.314,0.166
+Digits,abl: no spectral,G0.15+I0.05,-9.18,0.1255
+Digits,abl: no spectral,I0.10,-9.047,0.1129
+Digits,abl: no L2 term,G0.10,-11.516,0.1005
+Digits,abl: no L2 term,G0.20,-9.512,0.129
+Digits,abl: no L2 term,G0.30,-7.331,0.1657
+Digits,abl: no L2 term,G0.15+I0.05,-8.941,0.1285
+Digits,abl: no L2 term,I0.10,-8.635,0.1213
+Digits,abl: K=2,G0.10,-11.439,0.1018
+Digits,abl: K=2,G0.20,-9.447,0.1302
+Digits,abl: K=2,G0.30,-7.356,0.1655
+Digits,abl: K=2,G0.15+I0.05,-8.658,0.1342
+Digits,abl: K=2,I0.10,-8.332,0.127
+Digits,abl: K=4,G0.10,-11.701,0.0975
+Digits,abl: K=4,G0.20,-9.57,0.1279
+Digits,abl: K=4,G0.30,-7.322,0.1657
+Digits,abl: K=4,G0.15+I0.05,-9.111,0.1262
+Digits,abl: K=4,I0.10,-8.931,0.1165
+Digits,abl: K=12,G0.10,-11.689,0.0977
+Digits,abl: K=12,G0.20,-9.605,0.1274
+Digits,abl: K=12,G0.30,-7.362,0.165
+Digits,abl: K=12,G0.15+I0.05,-9.098,0.1264
+Digits,abl: K=12,I0.10,-8.853,0.117
+Olivetti,Noisy,G0.10,-15.038,0.0805
+Olivetti,Noisy,G0.20,-9.017,0.161
+Olivetti,Noisy,G0.30,-5.495,0.2416
+Olivetti,Noisy,G0.15+I0.05,-6.172,0.1662
+Olivetti,Noisy,I0.10,-4.772,0.0994
+Olivetti,Tikhonov,G0.10,-16.537,0.0675
+Olivetti,Tikhonov,G0.20,-15.836,0.0733
+Olivetti,Tikhonov,G0.30,-14.874,0.0819
+Olivetti,Tikhonov,G0.15+I0.05,-15.079,0.079
+Olivetti,Tikhonov,I0.10,-14.572,0.0828
+Olivetti,Low-pass,G0.10,-17.109,0.0619
+Olivetti,Low-pass,G0.20,-15.455,0.0758
+Olivetti,Low-pass,G0.30,-13.614,0.0941
+Olivetti,Low-pass,G0.15+I0.05,-13.896,0.0901
+Olivetti,Low-pass,I0.10,-13.13,0.0987
+Olivetti,Wiener,G0.10,-20.004,0.0449
+Olivetti,Wiener,G0.20,-17.104,0.0628
+Olivetti,Wiener,G0.30,-15.641,0.0745
+Olivetti,Wiener,G0.15+I0.05,-15.586,0.0727
+Olivetti,Wiener,I0.10,-11.41,0.098
+Olivetti,Graph TV,G0.10,-14.587,0.0882
+Olivetti,Graph TV,G0.20,-13.708,0.095
+Olivetti,Graph TV,G0.30,-12.74,0.1051
+Olivetti,Graph TV,G0.15+I0.05,-11.707,0.1065
+Olivetti,Graph TV,I0.10,-10.554,0.1169
+Olivetti,NARGU (ours),G0.10,-17.203,0.0628
+Olivetti,NARGU (ours),G0.20,-14.98,0.0813
+Olivetti,NARGU (ours),G0.30,-12.774,0.1048
+Olivetti,NARGU (ours),G0.15+I0.05,-14.948,0.0792
+Olivetti,NARGU (ours),I0.10,-16.571,0.0643
+Olivetti,Unrolled-L2,G0.10,-18.379,0.0548
+Olivetti,Unrolled-L2,G0.20,-12.707,0.1054
+Olivetti,Unrolled-L2,G0.30,-9.253,0.1569
+Olivetti,Unrolled-L2,G0.15+I0.05,-9.921,0.1134
+Olivetti,Unrolled-L2,I0.10,-8.547,0.0986
+Olivetti,MLP,G0.10,-15.675,0.0745
+Olivetti,MLP,G0.20,-10.006,0.1433
+Olivetti,MLP,G0.30,-6.543,0.2137
+Olivetti,MLP,G0.15+I0.05,-7.247,0.1597
+Olivetti,MLP,I0.10,-5.807,0.1587
+Olivetti,GCN,G0.10,-13.448,0.0969
+Olivetti,GCN,G0.20,-9.414,0.1539
+Olivetti,GCN,G0.30,-6.416,0.2172
+Olivetti,GCN,G0.15+I0.05,-7.101,0.1647
+Olivetti,GCN,I0.10,-5.866,0.1576
+Olivetti,abl: no robust,G0.10,-17.045,0.0642
+Olivetti,abl: no robust,G0.20,-15.082,0.0804
+Olivetti,abl: no robust,G0.30,-13.228,0.0995
+Olivetti,abl: no robust,G0.15+I0.05,-13.347,0.089
+Olivetti,abl: no robust,I0.10,-11.751,0.092
+Olivetti,abl: no noise-cond,G0.10,-17.262,0.0625
+Olivetti,abl: no noise-cond,G0.20,-14.846,0.0825
+Olivetti,abl: no noise-cond,G0.30,-12.578,0.1074
+Olivetti,abl: no noise-cond,G0.15+I0.05,-14.826,0.0799
+Olivetti,abl: no noise-cond,I0.10,-15.057,0.0726
+Olivetti,abl: no spectral,G0.10,-18.239,0.0557
+Olivetti,abl: no spectral,G0.20,-12.534,0.1075
+Olivetti,abl: no spectral,G0.30,-9.073,0.1602
+Olivetti,abl: no spectral,G0.15+I0.05,-11.131,0.1066
+Olivetti,abl: no spectral,I0.10,-14.133,0.0546
+Olivetti,abl: no L2 term,G0.10,-17.178,0.063
+Olivetti,abl: no L2 term,G0.20,-14.904,0.082
+Olivetti,abl: no L2 term,G0.30,-12.669,0.106
+Olivetti,abl: no L2 term,G0.15+I0.05,-14.823,0.0801
+Olivetti,abl: no L2 term,I0.10,-16.46,0.0648
+HAR,Noisy,G0.10,-20.143,0.0801
+HAR,Noisy,G0.20,-14.122,0.1602
+HAR,Noisy,G0.30,-10.6,0.2404
+HAR,Noisy,G0.15+I0.05,-11.404,0.163
+HAR,Noisy,I0.10,-9.85,0.0995
+HAR,Tikhonov,G0.10,-18.718,0.0757
+HAR,Tikhonov,G0.20,-17.041,0.1044
+HAR,Tikhonov,G0.30,-15.183,0.1362
+HAR,Tikhonov,G0.15+I0.05,-15.7,0.1156
+HAR,Tikhonov,I0.10,-14.658,0.1199
+HAR,Low-pass,G0.10,-18.475,0.0812
+HAR,Low-pass,G0.20,-16.407,0.1155
+HAR,Low-pass,G0.30,-14.281,0.1534
+HAR,Low-pass,G0.15+I0.05,-14.867,0.1344
+HAR,Low-pass,I0.10,-13.779,0.1487
+HAR,Wiener,G0.10,-21.649,0.0633
+HAR,Wiener,G0.20,-17.685,0.1013
+HAR,Wiener,G0.30,-15.392,0.1315
+HAR,Wiener,G0.15+I0.05,-15.792,0.1154
+HAR,Wiener,I0.10,-11.246,0.1199
+HAR,Graph TV,G0.10,-20.961,0.0695
+HAR,Graph TV,G0.20,-18.071,0.0981
+HAR,Graph TV,G0.30,-14.789,0.1448
+HAR,Graph TV,G0.15+I0.05,-14.521,0.114
+HAR,Graph TV,I0.10,-12.682,0.1182
+HAR,NARGU (ours),G0.10,-20.165,0.0624
+HAR,NARGU (ours),G0.20,-18.035,0.0888
+HAR,NARGU (ours),G0.30,-16.121,0.1166
+HAR,NARGU (ours),G0.15+I0.05,-16.509,0.1058
+HAR,NARGU (ours),I0.10,-17.228,0.0738
+HAR,Unrolled-L2,G0.10,-20.092,0.0675
+HAR,Unrolled-L2,G0.20,-17.695,0.1002
+HAR,Unrolled-L2,G0.30,-15.37,0.1358
+HAR,Unrolled-L2,G0.15+I0.05,-15.998,0.1136
+HAR,Unrolled-L2,I0.10,-14.776,0.1175
+HAR,MLP,G0.10,-19.866,0.0674
+HAR,MLP,G0.20,-17.88,0.0947
+HAR,MLP,G0.30,-15.723,0.127
+HAR,MLP,G0.15+I0.05,-16.284,0.1111
+HAR,MLP,I0.10,-15.058,0.1258
+HAR,GCN,G0.10,-19.038,0.0897
+HAR,GCN,G0.20,-14.551,0.1509
+HAR,GCN,G0.30,-11.252,0.2212
+HAR,GCN,G0.15+I0.05,-11.804,0.1588
+HAR,GCN,I0.10,-10.21,0.1485
+HAR,abl: no robust,G0.10,-20.189,0.0619
+HAR,abl: no robust,G0.20,-18.046,0.0881
+HAR,abl: no robust,G0.30,-16.137,0.1154
+HAR,abl: no robust,G0.15+I0.05,-16.584,0.1052
+HAR,abl: no robust,I0.10,-14.446,0.117
+HAR,abl: no noise-cond,G0.10,-19.988,0.0617
+HAR,abl: no noise-cond,G0.20,-18.051,0.0919
+HAR,abl: no noise-cond,G0.30,-15.706,0.1281
+HAR,abl: no noise-cond,G0.15+I0.05,-17.375,0.0963
+HAR,abl: no noise-cond,I0.10,-16.588,0.097
+HAR,abl: no spectral,G0.10,-19.978,0.0669
+HAR,abl: no spectral,G0.20,-17.646,0.1009
+HAR,abl: no spectral,G0.30,-15.252,0.1379
+HAR,abl: no spectral,G0.15+I0.05,-17.568,0.0967
+HAR,abl: no spectral,I0.10,-17.869,0.0721
+HAR,abl: no L2 term,G0.10,-20.871,0.0574
+HAR,abl: no L2 term,G0.20,-18.41,0.0851
+HAR,abl: no L2 term,G0.30,-16.271,0.1142
+HAR,abl: no L2 term,G0.15+I0.05,-16.979,0.1013
+HAR,abl: no L2 term,I0.10,-17.852,0.0686
